@@ -1,0 +1,79 @@
+LOCAL_PATH := $(call my-dir)
+
+ifeq ($(TARGET_DEVICE),a10_70l)
+
+ifeq ($(USE_MTK_CAMERA_WRAPPER),true)
+include $(CLEAR_VARS)
+LOCAL_MODULE := libcam1client
+LOCAL_SRC_FILES_64 := proprietary/lib64/libcam1client.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libcam1client.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := libcam_utils
+LOCAL_SRC_FILES_64 := proprietary/lib64/libcam_utils.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libcam_utils.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+endif
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := libmtkcamera_client
+LOCAL_SRC_FILES_64 := proprietary/lib64/libmtkcamera_client.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libmtkcamera_client.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := libdpframework
+LOCAL_SRC_FILES_64 := proprietary/lib64/libdpframework.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libdpframework.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := libbluetooth_mtk
+LOCAL_SRC_FILES_64 := proprietary/lib64/libbluetooth_mtk.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libbluetooth_mtk.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+# [Wi-Fi only removed] LOCAL_MODULE := librilmtk
+# [Wi-Fi only removed] LOCAL_SRC_FILES_64 := proprietary/lib64/librilmtk.so
+# [Wi-Fi only removed] LOCAL_SRC_FILES_32 := proprietary/lib/librilmtk.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+# [Wi-Fi only removed] LOCAL_MODULE := mtk-ril
+# [Wi-Fi only removed] LOCAL_SRC_FILES_64 := proprietary/lib64/mtk-ril.so
+# [Wi-Fi only removed] LOCAL_SRC_FILES_32 := proprietary/lib/mtk-ril.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := libui_ext
+LOCAL_SRC_FILES_64 := proprietary/lib64/libui_ext.so
+LOCAL_SRC_FILES_32 := proprietary/lib/libui_ext.so
+LOCAL_MULTILIB := both
+LOCAL_MODULE_CLASS := SHARED_LIBRARIES
+LOCAL_MODULE_SUFFIX := .so
+include $(BUILD_PREBUILT)
+
+endif
