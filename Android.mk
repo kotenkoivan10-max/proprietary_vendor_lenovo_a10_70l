@@ -311,16 +311,6 @@ LOCAL_MULTILIB := 32
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := libbt-vendor
-LOCAL_MODULE_OWNER := lenovo
-LOCAL_SRC_FILES := proprietary/lib/libbt-vendor.so
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MULTILIB := 32
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
 LOCAL_MODULE := libbwc
 LOCAL_MODULE_OWNER := lenovo
 LOCAL_SRC_FILES := proprietary/lib/libbwc.so
@@ -354,16 +344,6 @@ include $(CLEAR_VARS)
 LOCAL_MODULE := libcam.camshot
 LOCAL_MODULE_OWNER := lenovo
 LOCAL_SRC_FILES := proprietary/lib/libcam.camshot.so
-LOCAL_MODULE_TAGS := optional
-LOCAL_MODULE_CLASS := SHARED_LIBRARIES
-LOCAL_MODULE_SUFFIX := .so
-LOCAL_MULTILIB := 32
-include $(BUILD_PREBUILT)
-
-include $(CLEAR_VARS)
-LOCAL_MODULE := libcam.client
-LOCAL_MODULE_OWNER := lenovo
-LOCAL_SRC_FILES := proprietary/lib/libcam.client.so
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
