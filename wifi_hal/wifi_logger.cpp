@@ -27,6 +27,7 @@
 #include "common.h"
 #include "cpp_bindings.h"
 
+namespace android {}
 using namespace android;
 
 typedef enum {

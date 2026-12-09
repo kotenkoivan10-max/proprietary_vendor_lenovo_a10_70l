@@ -29,6 +29,7 @@
 #include "common.h"
 #include "cpp_bindings.h"
 
+namespace android {}
 using namespace android;
 #define RTT_RESULT_SIZE (sizeof(wifi_rtt_result));
 typedef enum {
